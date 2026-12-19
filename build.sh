@@ -33,8 +33,8 @@ if [ ! -d "$BUILD_DIR/emsdk" ]; then
 
 	git clone https://github.com/emscripten-core/emsdk.git .
 
-	./emsdk install 3.1.54
-	./emsdk activate 3.1.54
+	./emsdk install 3.1.60
+	./emsdk activate 3.1.60
 	echo "${BOLD}Emscripten SDK installed!${NONE}"
 
 	# patch the compiler, yes, i'm not fucking kidding
